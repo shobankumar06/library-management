@@ -14,7 +14,7 @@ const DeleteBook = () => {
   const handleDeleteBook = async () => {
     setLoading(true);
     try {
-      const response = await axios.delete(`http://localhost:3000/books/${id}`);
+      const response = await axios.delete(`${import.meta.env.VITE_API_URL}/books/${id}`);
       setLoading(false);
       enqueueSnackbar('Book Deleted successfully', { variant: 'success' });
       navigate("/show");

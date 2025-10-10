@@ -18,7 +18,7 @@ const EditBook = () => {
     const fetchData = async () => {
       setLoading(true);
       try {
-        const response = await axios.get(`http://localhost:3000/books/${id}`);
+        const response = await axios.get(`${import.meta.env.VITE_API_URL}/books${id}`);
         const d = await response.data;
         setAuthor(d.data.author);
         setPublishYear(d.data.publishYear);

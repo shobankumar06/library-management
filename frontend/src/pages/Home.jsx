@@ -17,7 +17,7 @@ const Home = () => {
     const fetchBooks = async () => {
       setLoading(true);
       try {
-        const response = await axios.get('http://localhost:3000/books');
+        const response = await axios.get(`${import.meta.env.VITE_API_URL}/books`);
         const data = await response.data;
         setBooks(data.data);
         setLoading(false);
