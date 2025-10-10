@@ -7,7 +7,7 @@ import path from 'path';
 import cors from "cors";
 dotenv.config();
 const PORT = 3000;
-const mongoDBURL = 'mongodb://localhost:27017/booksample';
+const mongoDBURL = process.env.MONGO_URI; 
 
 const __dirname = path.resolve();
 
